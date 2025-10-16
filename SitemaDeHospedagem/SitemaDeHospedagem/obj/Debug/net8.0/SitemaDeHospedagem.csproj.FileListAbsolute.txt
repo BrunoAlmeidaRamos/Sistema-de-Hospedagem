@@ -1,0 +1,14 @@
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\bin\Debug\net8.0\SitemaDeHospedagem.exe
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\bin\Debug\net8.0\SitemaDeHospedagem.deps.json
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\bin\Debug\net8.0\SitemaDeHospedagem.runtimeconfig.json
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\bin\Debug\net8.0\SitemaDeHospedagem.dll
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\bin\Debug\net8.0\SitemaDeHospedagem.pdb
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.AssemblyInfoInputs.cache
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.AssemblyInfo.cs
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.csproj.CoreCompileInputs.cache
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.dll
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\refint\SitemaDeHospedagem.dll
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.pdb
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\SitemaDeHospedagem.genruntimeconfig.cache
+C:\Users\Bruno Ramos\Documents\GitHub\Sitema_De_Hospedagem\SitemaDeHospedagem\SitemaDeHospedagem\obj\Debug\net8.0\ref\SitemaDeHospedagem.dll
